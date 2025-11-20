@@ -21,7 +21,11 @@ vim.api.nvim_create_autocmd('LspAttach', {
 })
 
 local has_luasnip, luasnip = pcall(require, 'luasnip')
-local cmp = require('cmp')
+local status_ok, cmp = pcall(require, 'cmp')
+
+if not status_ok then
+  return
+end
 
 cmp.setup({
   sources = {

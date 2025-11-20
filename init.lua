@@ -1,12 +1,10 @@
-vim.g.lspconfig_deprecation_warnings = 0 
 vim.g.lspconfig_deprecation_warnings = false
--- Set leader key (optional)
---
+-- Set leader key
 vim.g.mapleader = " "
-vim.g.python3_host_prog = "C:/Users/nobce/AppData/Local/Programs/Python/Python312/python.exe"
+vim.g.python3_host_prog = "/usr/bin/python3"
 
--- Full path to diff.exe inside Git
-vim.g.undotree_DiffCmd = "C:\\Program Files\\Git\\usr\\bin\\diff.exe"
+-- Full path to diff on macOS
+vim.g.undotree_DiffCmd = "/usr/bin/diff"
 
 -- Easier window navigation
 --

@@ -124,7 +124,8 @@ return require('packer').startup(function(use)
         ft = { 'tidal' },
         config = function()
             vim.g.tidal_target = "127.0.0.1:6010"
-            vim.g.tidal_boot = "C:\\Users\\nobce\\AppData\\Roaming\\cabal\\bin\\ghci.exe"
+            -- macOS: Use system ghci if available, or customize path
+            vim.g.tidal_boot = vim.fn.exepath("ghci") ~= "" and vim.fn.exepath("ghci") or "ghci"
         end
     }
 
