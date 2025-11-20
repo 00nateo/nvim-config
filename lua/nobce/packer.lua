@@ -128,6 +128,11 @@ return require('packer').startup(function(use)
             vim.g.tidal_boot = vim.fn.exepath("ghci") ~= "" and vim.fn.exepath("ghci") or "ghci"
         end
     }
+    use 'folke/which-key.nvim'
+    use {"lukas-reineke/indent-blankline.nvim", tag = '*', config = function()
+        require("ibl").setup()
+    end}
+
 
 
 end)
