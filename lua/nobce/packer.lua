@@ -119,18 +119,31 @@ return require('packer').startup(function(use)
         'akinsho/bufferline.nvim', tag = "*",
         requires = 'nvim-tree/nvim-web-devicons'
     }
-    use {
-        'tidalcycles/vim-tidal',
-        ft = { 'tidal' },
-        config = function()
-            vim.g.tidal_target = "127.0.0.1:6010"
-            -- macOS: Use system ghci if available, or customize path
-            vim.g.tidal_boot = vim.fn.exepath("ghci") ~= "" and vim.fn.exepath("ghci") or "ghci"
-        end
-    }
-    use 'folke/which-key.nvim'
+    use ('folke/which-key.nvim') 
+
     use {"lukas-reineke/indent-blankline.nvim", tag = '*', config = function()
         require("ibl").setup()
+    end}
+
+    use {'karb94/neoscroll.nvim', tag = '*', config = function()
+        require('neoscroll').setup({
+            mappings = {                 -- Keys to be mapped to their corresponding default scrolling animation
+                '<C-u>', '<C-d>',
+                '<C-b>', '<C-f>',
+            },
+            hide_cursor = true,          -- Hide cursor while scrolling
+            stop_eof = true,             -- Stop at <EOF> when scrolling downwards
+            respect_scrolloff = false,   -- Stop scrolling when the cursor reaches the scrolloff margin of the file
+            cursor_scrolls_alone = true, -- The cursor will keep on scrolling even if the window cannot scroll further
+            duration_multiplier = 1.0,   -- Global duration multiplier
+            easing = 'linear',           -- Default easing function
+            pre_hook = nil,              -- Function to run before the scrolling animation starts
+            post_hook = nil,             -- Function to run after the scrolling animation ends
+            performance_mode = false,    -- Disable "Performance Mode" on all buffers.
+            ignored_events = {           -- Events ignored while scrolling
+                'WinScrolled', 'CursorMoved'
+            },
+        })
     end}
 
 
