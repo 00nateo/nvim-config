@@ -1,7 +1,9 @@
 vim.g.lspconfig_deprecation_warnings = false
 -- Set leader key
 vim.g.mapleader = " "
-vim.g.python3_host_prog = "/usr/bin/python3"
+vim.g.maplocalleader = " "
+local py = vim.fn.exepath("python3")
+vim.g.python3_host_prog = (py ~= "" and py) or "/usr/bin/python3"
 
 -- Full path to diff on macOS
 vim.g.undotree_DiffCmd = "/usr/bin/diff"
@@ -20,7 +22,11 @@ vim.keymap.set("c", "kj", "<Esc>")
 -- Visual mode: <Tab> to Escape
 vim.keymap.set("v", "<Tab>", "<Esc>")
 
-
+-- System copy paste
+vim.keymap.set("n", '<leader>y', '"+y"')
+vim.keymap.set("n", '<leader>pp', '"+p"')
+vim.keymap.set("v", '<leader>y', '"+y"')
+vim.keymap.set("v", '<leader>pp', '"+p"')
 
 -- Disable Esc in insert and command mode
 vim.keymap.set("i", "<Esc>", "<nop>")
@@ -44,4 +50,8 @@ vim.opt.number = true            -- set number
 vim.opt.smartindent = true       -- set smartindent
 vim.opt.syntax = "on"            -- syntax highlighting
 
+-- Configure texpresso path
+local texpresso_path = "/Users/loaner/.config/nvim/texpresso/build/texpresso"
+vim.g.texpresso_path = texpresso_path
 
+pcall(require, "nobce.packer")

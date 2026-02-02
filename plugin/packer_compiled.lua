@@ -49,8 +49,8 @@ local function save_profiles(threshold)
 end
 
 time([[Luarocks path setup]], true)
-local package_path_str = "/Users/lending/.cache/nvim/packer_hererocks/2.1.1763318511/share/lua/5.1/?.lua;/Users/lending/.cache/nvim/packer_hererocks/2.1.1763318511/share/lua/5.1/?/init.lua;/Users/lending/.cache/nvim/packer_hererocks/2.1.1763318511/lib/luarocks/rocks-5.1/?.lua;/Users/lending/.cache/nvim/packer_hererocks/2.1.1763318511/lib/luarocks/rocks-5.1/?/init.lua"
-local install_cpath_pattern = "/Users/lending/.cache/nvim/packer_hererocks/2.1.1763318511/lib/lua/5.1/?.so"
+local package_path_str = "/Users/loaner/.cache/nvim/packer_hererocks/2.1.1765228720/share/lua/5.1/?.lua;/Users/loaner/.cache/nvim/packer_hererocks/2.1.1765228720/share/lua/5.1/?/init.lua;/Users/loaner/.cache/nvim/packer_hererocks/2.1.1765228720/lib/luarocks/rocks-5.1/?.lua;/Users/loaner/.cache/nvim/packer_hererocks/2.1.1765228720/lib/luarocks/rocks-5.1/?/init.lua"
+local install_cpath_pattern = "/Users/loaner/.cache/nvim/packer_hererocks/2.1.1765228720/lib/lua/5.1/?.so"
 if not string.find(package.path, package_path_str, 1, true) then
   package.path = package.path .. ';' .. package_path_str
 end
@@ -76,184 +76,196 @@ time([[Defining packer_plugins]], true)
 _G.packer_plugins = {
   LuaSnip = {
     loaded = true,
-    path = "/Users/lending/.local/share/nvim/site/pack/packer/start/LuaSnip",
+    path = "/Users/loaner/.local/share/nvim/site/pack/packer/start/LuaSnip",
     url = "https://github.com/L3MON4D3/LuaSnip"
+  },
+  ["autoclose.nvim"] = {
+    config = { "\27LJ\2\n7\0\0\3\0\3\0\0066\0\0\0'\2\1\0B\0\2\0029\0\2\0B\0\1\1K\0\1\0\nsetup\14autoclose\frequire\0" },
+    loaded = true,
+    path = "/Users/loaner/.local/share/nvim/site/pack/packer/start/autoclose.nvim",
+    url = "https://github.com/m4xshen/autoclose.nvim"
   },
   ["bufferline.nvim"] = {
     loaded = true,
-    path = "/Users/lending/.local/share/nvim/site/pack/packer/start/bufferline.nvim",
+    path = "/Users/loaner/.local/share/nvim/site/pack/packer/start/bufferline.nvim",
     url = "https://github.com/akinsho/bufferline.nvim"
   },
   ["cmp-buffer"] = {
     loaded = true,
-    path = "/Users/lending/.local/share/nvim/site/pack/packer/start/cmp-buffer",
+    path = "/Users/loaner/.local/share/nvim/site/pack/packer/start/cmp-buffer",
     url = "https://github.com/hrsh7th/cmp-buffer"
   },
   ["cmp-nvim-lsp"] = {
     loaded = true,
-    path = "/Users/lending/.local/share/nvim/site/pack/packer/start/cmp-nvim-lsp",
+    path = "/Users/loaner/.local/share/nvim/site/pack/packer/start/cmp-nvim-lsp",
     url = "https://github.com/hrsh7th/cmp-nvim-lsp"
   },
   ["cmp-nvim-lua"] = {
     loaded = true,
-    path = "/Users/lending/.local/share/nvim/site/pack/packer/start/cmp-nvim-lua",
+    path = "/Users/loaner/.local/share/nvim/site/pack/packer/start/cmp-nvim-lua",
     url = "https://github.com/hrsh7th/cmp-nvim-lua"
   },
   ["cmp-path"] = {
     loaded = true,
-    path = "/Users/lending/.local/share/nvim/site/pack/packer/start/cmp-path",
+    path = "/Users/loaner/.local/share/nvim/site/pack/packer/start/cmp-path",
     url = "https://github.com/hrsh7th/cmp-path"
   },
   cmp_luasnip = {
     loaded = true,
-    path = "/Users/lending/.local/share/nvim/site/pack/packer/start/cmp_luasnip",
+    path = "/Users/loaner/.local/share/nvim/site/pack/packer/start/cmp_luasnip",
     url = "https://github.com/saadparwaiz1/cmp_luasnip"
   },
   ["codecompanion.nvim"] = {
     loaded = true,
-    path = "/Users/lending/.local/share/nvim/site/pack/packer/start/codecompanion.nvim",
+    path = "/Users/loaner/.local/share/nvim/site/pack/packer/start/codecompanion.nvim",
     url = "https://github.com/olimorris/codecompanion.nvim"
   },
   ["copilot.lua"] = {
-    config = { "\27LJ\2\nö\1\0\0\5\0\n\0\r6\0\0\0'\2\1\0B\0\2\0029\0\2\0005\2\4\0005\3\3\0=\3\5\0025\3\6\0005\4\a\0=\4\b\3=\3\t\2B\0\2\1K\0\1\0\15suggestion\vkeymap\1\0\6\tnext\1\16accept_word\1\tprev\1\fdismiss\1\16accept_line\1\vaccept\n<Tab>\1\0\3\vkeymap\0\22trigger_on_accept\1\17auto_trigger\1\npanel\1\0\2\15suggestion\0\npanel\0\1\0\1\fenabled\1\nsetup\fcopilot\frequire\0" },
+    config = { "\27LJ\2\nö\1\0\0\5\0\n\0\r6\0\0\0'\2\1\0B\0\2\0029\0\2\0005\2\4\0005\3\3\0=\3\5\0025\3\6\0005\4\a\0=\4\b\3=\3\t\2B\0\2\1K\0\1\0\15suggestion\vkeymap\1\0\6\16accept_line\1\tnext\1\tprev\1\vaccept\n<Tab>\16accept_word\1\fdismiss\1\1\0\3\vkeymap\0\22trigger_on_accept\1\17auto_trigger\1\npanel\1\0\2\15suggestion\0\npanel\0\1\0\1\fenabled\1\nsetup\fcopilot\frequire\0" },
     loaded = false,
     needs_bufread = false,
     only_cond = false,
-    path = "/Users/lending/.local/share/nvim/site/pack/packer/opt/copilot.lua",
+    path = "/Users/loaner/.local/share/nvim/site/pack/packer/opt/copilot.lua",
     url = "https://github.com/zbirenbaum/copilot.lua"
   },
   ["dressing.nvim"] = {
     loaded = true,
-    path = "/Users/lending/.local/share/nvim/site/pack/packer/start/dressing.nvim",
+    path = "/Users/loaner/.local/share/nvim/site/pack/packer/start/dressing.nvim",
     url = "https://github.com/stevearc/dressing.nvim"
   },
   ["friendly-snippets"] = {
     loaded = true,
-    path = "/Users/lending/.local/share/nvim/site/pack/packer/start/friendly-snippets",
+    path = "/Users/loaner/.local/share/nvim/site/pack/packer/start/friendly-snippets",
     url = "https://github.com/rafamadriz/friendly-snippets"
   },
   ["gruvbox-material"] = {
     config = { "\27LJ\2\nè\1\0\0\3\0\f\0\0216\0\0\0009\0\1\0'\2\2\0B\0\2\0016\0\0\0009\0\3\0'\1\5\0=\1\4\0006\0\0\0009\0\3\0'\1\a\0=\1\6\0006\0\0\0009\0\b\0+\1\2\0=\1\t\0006\0\0\0009\0\b\0'\1\v\0=\1\n\0K\0\1\0\tdark\15background\18termguicolors\6o\rmaterial gruvbox_material_foreground\tsoft gruvbox_material_background\6g!colorscheme gruvbox-material\bcmd\bvim\0" },
     loaded = true,
-    path = "/Users/lending/.local/share/nvim/site/pack/packer/start/gruvbox-material",
+    path = "/Users/loaner/.local/share/nvim/site/pack/packer/start/gruvbox-material",
     url = "https://github.com/sainnhe/gruvbox-material"
   },
   harpoon = {
     loaded = true,
-    path = "/Users/lending/.local/share/nvim/site/pack/packer/start/harpoon",
+    path = "/Users/loaner/.local/share/nvim/site/pack/packer/start/harpoon",
     url = "https://github.com/theprimeagen/harpoon"
   },
   ["img-clip.nvim"] = {
     loaded = true,
-    path = "/Users/lending/.local/share/nvim/site/pack/packer/start/img-clip.nvim",
+    path = "/Users/loaner/.local/share/nvim/site/pack/packer/start/img-clip.nvim",
     url = "https://github.com/HakonHarnes/img-clip.nvim"
   },
   ["indent-blankline.nvim"] = {
     config = { "\27LJ\2\n1\0\0\3\0\3\0\0066\0\0\0'\2\1\0B\0\2\0029\0\2\0B\0\1\1K\0\1\0\nsetup\bibl\frequire\0" },
     loaded = true,
-    path = "/Users/lending/.local/share/nvim/site/pack/packer/start/indent-blankline.nvim",
+    path = "/Users/loaner/.local/share/nvim/site/pack/packer/start/indent-blankline.nvim",
     url = "https://github.com/lukas-reineke/indent-blankline.nvim"
   },
   ["lualine.nvim"] = {
     loaded = true,
-    path = "/Users/lending/.local/share/nvim/site/pack/packer/start/lualine.nvim",
+    path = "/Users/loaner/.local/share/nvim/site/pack/packer/start/lualine.nvim",
     url = "https://github.com/nvim-lualine/lualine.nvim"
   },
   ["mason-lspconfig.nvim"] = {
     loaded = true,
-    path = "/Users/lending/.local/share/nvim/site/pack/packer/start/mason-lspconfig.nvim",
+    path = "/Users/loaner/.local/share/nvim/site/pack/packer/start/mason-lspconfig.nvim",
     url = "https://github.com/williamboman/mason-lspconfig.nvim"
   },
   ["mason.nvim"] = {
     loaded = true,
-    path = "/Users/lending/.local/share/nvim/site/pack/packer/start/mason.nvim",
+    path = "/Users/loaner/.local/share/nvim/site/pack/packer/start/mason.nvim",
     url = "https://github.com/williamboman/mason.nvim"
   },
   ["neo-tree.nvim"] = {
     loaded = true,
-    path = "/Users/lending/.local/share/nvim/site/pack/packer/start/neo-tree.nvim",
+    path = "/Users/loaner/.local/share/nvim/site/pack/packer/start/neo-tree.nvim",
     url = "https://github.com/nvim-neo-tree/neo-tree.nvim"
   },
   ["neoscroll.nvim"] = {
-    config = { "\27LJ\2\nØ\2\0\0\4\0\b\0\v6\0\0\0'\2\1\0B\0\2\0029\0\2\0005\2\4\0005\3\3\0=\3\5\0025\3\6\0=\3\a\2B\0\2\1K\0\1\0\19ignored_events\1\3\0\0\16WinScrolled\16CursorMoved\rmappings\1\0\v\25cursor_scrolls_alone\2\22respect_scrolloff\1\veasing\vlinear\rstop_eof\2\14post_hook\0\21performance_mode\1\19ignored_events\0\16hide_cursor\2\24duration_multiplier\3\1\rmappings\0\rpre_hook\0\1\n\0\0\n<C-u>\n<C-d>\n<C-b>\n<C-f>\n<C-y>\n<C-e>\azt\azz\azb\nsetup\14neoscroll\frequire\0" },
+    config = { "\27LJ\2\n§\2\0\0\4\0\a\0\v6\0\0\0'\2\1\0B\0\2\0029\0\2\0005\2\3\0004\3\0\0=\3\4\0025\3\5\0=\3\6\2B\0\2\1K\0\1\0\19ignored_events\1\3\0\0\16WinScrolled\16CursorMoved\rmappings\1\0\v\rstop_eof\2\16hide_cursor\2\rmappings\0\19ignored_events\0\21performance_mode\1\14post_hook\0\rpre_hook\0\veasing\vlinear\24duration_multiplier\3\1\25cursor_scrolls_alone\2\22respect_scrolloff\1\nsetup\14neoscroll\frequire\0" },
     loaded = true,
-    path = "/Users/lending/.local/share/nvim/site/pack/packer/start/neoscroll.nvim",
+    path = "/Users/loaner/.local/share/nvim/site/pack/packer/start/neoscroll.nvim",
     url = "https://github.com/karb94/neoscroll.nvim"
   },
   ["nui.nvim"] = {
     loaded = true,
-    path = "/Users/lending/.local/share/nvim/site/pack/packer/start/nui.nvim",
+    path = "/Users/loaner/.local/share/nvim/site/pack/packer/start/nui.nvim",
     url = "https://github.com/MunifTanjim/nui.nvim"
   },
   ["nvim-cmp"] = {
     loaded = true,
-    path = "/Users/lending/.local/share/nvim/site/pack/packer/start/nvim-cmp",
+    path = "/Users/loaner/.local/share/nvim/site/pack/packer/start/nvim-cmp",
     url = "https://github.com/hrsh7th/nvim-cmp"
   },
   ["nvim-lspconfig"] = {
     loaded = true,
-    path = "/Users/lending/.local/share/nvim/site/pack/packer/start/nvim-lspconfig",
+    path = "/Users/loaner/.local/share/nvim/site/pack/packer/start/nvim-lspconfig",
     url = "https://github.com/neovim/nvim-lspconfig"
   },
   ["nvim-treesitter"] = {
     loaded = true,
-    path = "/Users/lending/.local/share/nvim/site/pack/packer/start/nvim-treesitter",
+    path = "/Users/loaner/.local/share/nvim/site/pack/packer/start/nvim-treesitter",
     url = "https://github.com/nvim-treesitter/nvim-treesitter"
   },
   ["nvim-web-devicons"] = {
     loaded = true,
-    path = "/Users/lending/.local/share/nvim/site/pack/packer/start/nvim-web-devicons",
+    path = "/Users/loaner/.local/share/nvim/site/pack/packer/start/nvim-web-devicons",
     url = "https://github.com/nvim-tree/nvim-web-devicons"
   },
   ["oil.nvim"] = {
     config = { "\27LJ\2\n1\0\0\3\0\3\0\0066\0\0\0'\2\1\0B\0\2\0029\0\2\0B\0\1\1K\0\1\0\nsetup\boil\frequire\0" },
     loaded = true,
-    path = "/Users/lending/.local/share/nvim/site/pack/packer/start/oil.nvim",
+    path = "/Users/loaner/.local/share/nvim/site/pack/packer/start/oil.nvim",
     url = "https://github.com/stevearc/oil.nvim"
   },
   ["packer.nvim"] = {
     loaded = true,
-    path = "/Users/lending/.local/share/nvim/site/pack/packer/start/packer.nvim",
+    path = "/Users/loaner/.local/share/nvim/site/pack/packer/start/packer.nvim",
     url = "https://github.com/wbthomason/packer.nvim"
   },
   ["plenary.nvim"] = {
     loaded = true,
-    path = "/Users/lending/.local/share/nvim/site/pack/packer/start/plenary.nvim",
+    path = "/Users/loaner/.local/share/nvim/site/pack/packer/start/plenary.nvim",
     url = "https://github.com/nvim-lua/plenary.nvim"
   },
   ["snacks.nvim"] = {
     loaded = true,
-    path = "/Users/lending/.local/share/nvim/site/pack/packer/start/snacks.nvim",
+    path = "/Users/loaner/.local/share/nvim/site/pack/packer/start/snacks.nvim",
     url = "https://github.com/folke/snacks.nvim"
   },
   ["telescope.nvim"] = {
     loaded = true,
-    path = "/Users/lending/.local/share/nvim/site/pack/packer/start/telescope.nvim",
+    path = "/Users/loaner/.local/share/nvim/site/pack/packer/start/telescope.nvim",
     url = "https://github.com/nvim-telescope/telescope.nvim"
+  },
+  ["texpresso.vim"] = {
+    loaded = true,
+    path = "/Users/loaner/.local/share/nvim/site/pack/packer/start/texpresso.vim",
+    url = "https://github.com/let-def/texpresso.vim"
   },
   ["toggleterm.nvim"] = {
     config = { "\27LJ\2\n8\0\0\3\0\3\0\0066\0\0\0'\2\1\0B\0\2\0029\0\2\0B\0\1\1K\0\1\0\nsetup\15toggleterm\frequire\0" },
     loaded = true,
-    path = "/Users/lending/.local/share/nvim/site/pack/packer/start/toggleterm.nvim",
+    path = "/Users/loaner/.local/share/nvim/site/pack/packer/start/toggleterm.nvim",
     url = "https://github.com/akinsho/toggleterm.nvim"
   },
-  undotree = {
+  ["vim-be-good"] = {
     loaded = true,
-    path = "/Users/lending/.local/share/nvim/site/pack/packer/start/undotree",
-    url = "https://github.com/mbbill/undotree"
+    path = "/Users/loaner/.local/share/nvim/site/pack/packer/start/vim-be-good",
+    url = "https://github.com/theprimeagen/vim-be-good"
+  },
+  vimtex = {
+    loaded = true,
+    path = "/Users/loaner/.local/share/nvim/site/pack/packer/start/vimtex",
+    url = "https://github.com/lervag/vimtex"
   },
   ["which-key.nvim"] = {
     loaded = true,
-    path = "/Users/lending/.local/share/nvim/site/pack/packer/start/which-key.nvim",
+    path = "/Users/loaner/.local/share/nvim/site/pack/packer/start/which-key.nvim",
     url = "https://github.com/folke/which-key.nvim"
   }
 }
 
 time([[Defining packer_plugins]], false)
--- Config for: indent-blankline.nvim
-time([[Config for indent-blankline.nvim]], true)
-try_loadstring("\27LJ\2\n1\0\0\3\0\3\0\0066\0\0\0'\2\1\0B\0\2\0029\0\2\0B\0\1\1K\0\1\0\nsetup\bibl\frequire\0", "config", "indent-blankline.nvim")
-time([[Config for indent-blankline.nvim]], false)
 -- Config for: oil.nvim
 time([[Config for oil.nvim]], true)
 try_loadstring("\27LJ\2\n1\0\0\3\0\3\0\0066\0\0\0'\2\1\0B\0\2\0029\0\2\0B\0\1\1K\0\1\0\nsetup\boil\frequire\0", "config", "oil.nvim")
@@ -266,10 +278,18 @@ time([[Config for toggleterm.nvim]], false)
 time([[Config for gruvbox-material]], true)
 try_loadstring("\27LJ\2\nè\1\0\0\3\0\f\0\0216\0\0\0009\0\1\0'\2\2\0B\0\2\0016\0\0\0009\0\3\0'\1\5\0=\1\4\0006\0\0\0009\0\3\0'\1\a\0=\1\6\0006\0\0\0009\0\b\0+\1\2\0=\1\t\0006\0\0\0009\0\b\0'\1\v\0=\1\n\0K\0\1\0\tdark\15background\18termguicolors\6o\rmaterial gruvbox_material_foreground\tsoft gruvbox_material_background\6g!colorscheme gruvbox-material\bcmd\bvim\0", "config", "gruvbox-material")
 time([[Config for gruvbox-material]], false)
+-- Config for: autoclose.nvim
+time([[Config for autoclose.nvim]], true)
+try_loadstring("\27LJ\2\n7\0\0\3\0\3\0\0066\0\0\0'\2\1\0B\0\2\0029\0\2\0B\0\1\1K\0\1\0\nsetup\14autoclose\frequire\0", "config", "autoclose.nvim")
+time([[Config for autoclose.nvim]], false)
 -- Config for: neoscroll.nvim
 time([[Config for neoscroll.nvim]], true)
-try_loadstring("\27LJ\2\nØ\2\0\0\4\0\b\0\v6\0\0\0'\2\1\0B\0\2\0029\0\2\0005\2\4\0005\3\3\0=\3\5\0025\3\6\0=\3\a\2B\0\2\1K\0\1\0\19ignored_events\1\3\0\0\16WinScrolled\16CursorMoved\rmappings\1\0\v\25cursor_scrolls_alone\2\22respect_scrolloff\1\veasing\vlinear\rstop_eof\2\14post_hook\0\21performance_mode\1\19ignored_events\0\16hide_cursor\2\24duration_multiplier\3\1\rmappings\0\rpre_hook\0\1\n\0\0\n<C-u>\n<C-d>\n<C-b>\n<C-f>\n<C-y>\n<C-e>\azt\azz\azb\nsetup\14neoscroll\frequire\0", "config", "neoscroll.nvim")
+try_loadstring("\27LJ\2\n§\2\0\0\4\0\a\0\v6\0\0\0'\2\1\0B\0\2\0029\0\2\0005\2\3\0004\3\0\0=\3\4\0025\3\5\0=\3\6\2B\0\2\1K\0\1\0\19ignored_events\1\3\0\0\16WinScrolled\16CursorMoved\rmappings\1\0\v\rstop_eof\2\16hide_cursor\2\rmappings\0\19ignored_events\0\21performance_mode\1\14post_hook\0\rpre_hook\0\veasing\vlinear\24duration_multiplier\3\1\25cursor_scrolls_alone\2\22respect_scrolloff\1\nsetup\14neoscroll\frequire\0", "config", "neoscroll.nvim")
 time([[Config for neoscroll.nvim]], false)
+-- Config for: indent-blankline.nvim
+time([[Config for indent-blankline.nvim]], true)
+try_loadstring("\27LJ\2\n1\0\0\3\0\3\0\0066\0\0\0'\2\1\0B\0\2\0029\0\2\0B\0\1\1K\0\1\0\nsetup\bibl\frequire\0", "config", "indent-blankline.nvim")
+time([[Config for indent-blankline.nvim]], false)
 vim.cmd [[augroup packer_load_aucmds]]
 vim.cmd [[au!]]
   -- Event lazy-loads

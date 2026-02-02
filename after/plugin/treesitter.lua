@@ -5,7 +5,7 @@ end
 
 configs.setup {
   ensure_installed = {"lua", "java", "python", "cpp", "javascript", "dart", "html", "typescript", "json", "css"},
-  sync_install = false,
+  sync_install = true,
   auto_install = true,
 
   ignore_install = { "tsx" },

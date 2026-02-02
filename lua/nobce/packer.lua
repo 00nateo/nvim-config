@@ -8,12 +8,13 @@ return require('packer').startup(function(use)
     use("MunifTanjim/nui.nvim")
     use("nvim-tree/nvim-web-devicons")
     
-    use {
-        'nvim-telescope/telescope.nvim', tag = '0.1.8',
+    -- File search
+    use { 'nvim-telescope/telescope.nvim', tag = '0.1.8',
         requires = { {'nvim-lua/plenary.nvim'} }
     }
-    use({
-        'sainnhe/gruvbox-material',
+
+    -- Theme
+    use({'sainnhe/gruvbox-material',
         config = function()
             vim.cmd('colorscheme gruvbox-material')
             vim.g.gruvbox_material_background = 'soft'
@@ -29,10 +30,12 @@ return require('packer').startup(function(use)
             --vim.api.nvim_set_hl(0, 'EndOfBuffer', { bg = 'none' })
         end
     })
+
+    -- Harpoon
     use('theprimeagen/harpoon')
-    use('mbbill/undotree')
-    use {
-        "nvim-neo-tree/neo-tree.nvim",
+
+    -- Neotree
+    use {"nvim-neo-tree/neo-tree.nvim",
         branch = "v3.x",
         requires = {
             "nvim-lua/plenary.nvim",
@@ -41,14 +44,15 @@ return require('packer').startup(function(use)
         }
     }
     
-    use {
-        "stevearc/oil.nvim",
+    -- OIL!!!!
+    use {"stevearc/oil.nvim",
         config = function()
             require("oil").setup()
         end
     }
-    use{
-        'nvim-treesitter/nvim-treesitter',
+
+    -- Tree sitter
+    use{'nvim-treesitter/nvim-treesitter',
         run = function()
             local ts_update = require('nvim-treesitter.install').update({ with_sync = true })
             require("nvim-treesitter.install").prefer_git = false
@@ -61,8 +65,7 @@ return require('packer').startup(function(use)
     use "williamboman/mason-lspconfig.nvim"
     
     -- Copilot 
-    use({
-        "zbirenbaum/copilot.lua",
+    use({"zbirenbaum/copilot.lua",
         event = "InsertEnter",
         config = function()
             require("copilot").setup({
@@ -101,8 +104,7 @@ return require('packer').startup(function(use)
     use 'HakonHarnes/img-clip.nvim'
     use 'stevearc/dressing.nvim'
     use 'folke/snacks.nvim'
-    use({
-        "olimorris/codecompanion.nvim",
+    use({"olimorris/codecompanion.nvim",
         requires = {
             "nvim-lua/plenary.nvim",
         }
@@ -111,12 +113,11 @@ return require('packer').startup(function(use)
         require("toggleterm").setup()
     end}
 
-    use{
-        'nvim-lualine/lualine.nvim',
+    -- Bottom Line
+    use{'nvim-lualine/lualine.nvim',
         requires = { 'nvim-tree/nvim-web-devicons', opt = true }
     }
-    use{
-        'akinsho/bufferline.nvim', tag = "*",
+    use{'akinsho/bufferline.nvim', tag = "*",
         requires = 'nvim-tree/nvim-web-devicons'
     }
     use ('folke/which-key.nvim') 
@@ -128,8 +129,8 @@ return require('packer').startup(function(use)
     use {'karb94/neoscroll.nvim', tag = '*', config = function()
         require('neoscroll').setup({
             mappings = {                 -- Keys to be mapped to their corresponding default scrolling animation
-                '<C-u>', '<C-d>',
-                '<C-b>', '<C-f>',
+                -- '<C-u>', '<C-d>',
+                -- '<C-b>', '<C-f>',
             },
             hide_cursor = true,          -- Hide cursor while scrolling
             stop_eof = true,             -- Stop at <EOF> when scrolling downwards
@@ -145,6 +146,42 @@ return require('packer').startup(function(use)
             },
         })
     end}
+
+    use {'m4xshen/autoclose.nvim', tag = '*', config = function() 
+        require("autoclose").setup()
+    end}
+    use 'theprimeagen/vim-be-good'
+
+
+    -- use {'chrisgrieser/nvim-origami', tag = '*', config = function() 
+    --     -- default settings
+    --     require("origami").setup {
+    --         useLspFoldsWithTreesitterFallback = true,
+    --         pauseFoldsOnSearch = true,
+    --         foldtext = {
+    --             enabled = true,
+    --             padding = 3,
+    --             lineCount = {
+    --                 template = "%d lines", -- `%d` is replaced with the number of folded lines
+    --                 hlgroup = "Comment",
+    --             },
+    --             diagnosticsCount = true, -- uses hlgroups and icons from `vim.diagnostic.config().signs`
+    --             gitsignsCount = true, -- requires `gitsigns.nvim`
+    --             disableOnFt = { "snacks_picker_input" }, ---@type string[]
+    --         },
+    --         autoFold = {
+    --             enabled = false,
+    --             kinds = { "comment", "imports" }, ---@type lsp.FoldingRangeKind[]
+    --         },
+    --         foldKeymaps = {
+    --             setup = true, -- modifies `h`, `l`, `^`, and `$`
+    --             closeOnlyOnFirstColumn = false, -- `h` and `^` only close in the 1st column
+    --             scrollLeftOnCaret = false, -- `^` should scroll left (basically mapped to `0^`)
+    --         },
+    --     }
+    -- end}
+    use {"let-def/texpresso.vim"}
+    use {"lervag/vimtex"}
 
 
 
