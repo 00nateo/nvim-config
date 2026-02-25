@@ -1,7 +1,20 @@
 vim.opt.signcolumn = 'yes'
 
-vim.g.lspconfig_deprecation_warnings = false
-
+-- vim.g.lspconfig_deprecation_warnings = false
+-- vim.diagnostic.config({virtual_text=true})
+-- vim.diagnostic.config({virtual_lines=true})
+-- vim.diagnostic.config({
+--     virtual_text = {
+--         severity = {
+--             vim.diagnostic.severity.ERROR,
+--             vim.diagnostic.severity.INFO,
+--             vim.diagnostic.severity.HINT,
+--
+--         }
+--     }
+-- })
+--
+--
 vim.api.nvim_create_autocmd('LspAttach', {
   callback = function(event)
     local opts = { buffer = event.buf }

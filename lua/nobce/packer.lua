@@ -7,9 +7,9 @@ return require('packer').startup(function(use)
     use("nvim-lua/plenary.nvim")
     use("MunifTanjim/nui.nvim")
     use("nvim-tree/nvim-web-devicons")
-    
-    -- File search
-    use { 'nvim-telescope/telescope.nvim', tag = '0.1.8',
+
+    use {
+        'nvim-telescope/telescope.nvim', tag = '0.1.8',
         requires = { {'nvim-lua/plenary.nvim'} }
     }
 
@@ -45,7 +45,8 @@ return require('packer').startup(function(use)
     }
     
     -- OIL!!!!
-    use {"stevearc/oil.nvim",
+    use {
+        "stevearc/oil.nvim",
         config = function()
             require("oil").setup()
         end
@@ -59,11 +60,11 @@ return require('packer').startup(function(use)
             ts_update()
         end,
     }
-    
+
     -- Mason for managing LSPs (ONLY LOAD ONCE)
     use "williamboman/mason.nvim"
     use "williamboman/mason-lspconfig.nvim"
-    
+
     -- Copilot 
     use({"zbirenbaum/copilot.lua",
         event = "InsertEnter",
@@ -87,7 +88,7 @@ return require('packer').startup(function(use)
             })
         end,
     })
-    
+
     -- Completion plugins
     use 'hrsh7th/nvim-cmp'
     use 'hrsh7th/cmp-buffer'
@@ -96,11 +97,11 @@ return require('packer').startup(function(use)
     use 'hrsh7th/cmp-nvim-lua'
     use 'neovim/nvim-lspconfig'
     use 'saadparwaiz1/cmp_luasnip'
-    
+
     -- Snippets
     use 'L3MON4D3/LuaSnip'
     use 'rafamadriz/friendly-snippets'
-    
+
     use 'HakonHarnes/img-clip.nvim'
     use 'stevearc/dressing.nvim'
     use 'folke/snacks.nvim'
@@ -145,11 +146,12 @@ return require('packer').startup(function(use)
                 'WinScrolled', 'CursorMoved'
             },
         })
-    end}
 
-    use {'m4xshen/autoclose.nvim', tag = '*', config = function() 
+    end}
+    use {'m4xshen/autoclose.nvim', tag = '*', config = function()
         require("autoclose").setup()
     end}
+
     use 'theprimeagen/vim-be-good'
 
 
@@ -182,6 +184,22 @@ return require('packer').startup(function(use)
     -- end}
     use {"let-def/texpresso.vim"}
     use {"lervag/vimtex"}
+    use({
+        'MeanderingProgrammer/render-markdown.nvim',
+        after = { 'nvim-treesitter' },
+        requires = { 'nvim-mini/mini.nvim', opt = true },            -- if you use the mini.nvim suite
+        -- requires = { 'nvim-mini/mini.icons', opt = true },        -- if you use standalone mini plugins
+        -- requires = { 'nvim-tree/nvim-web-devicons', opt = true }, -- if you prefer nvim-web-devicons
+        config = function()
+            require('render-markdown').setup({
+                code = {
+                    enabled = true
+                }
+            })
+        end,
+    })
+    use{'rachartier/tiny-inline-diagnostic.nvim'}
+
 
 
 
