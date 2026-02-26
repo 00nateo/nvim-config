@@ -64,6 +64,7 @@ return require('packer').startup(function(use)
     -- Mason for managing LSPs (ONLY LOAD ONCE)
     use "williamboman/mason.nvim"
     use "williamboman/mason-lspconfig.nvim"
+    use "lewis6991/gitsigns.nvim"
 
     -- Copilot 
     use({"zbirenbaum/copilot.lua",
@@ -121,7 +122,7 @@ return require('packer').startup(function(use)
     use{'akinsho/bufferline.nvim', tag = "*",
         requires = 'nvim-tree/nvim-web-devicons'
     }
-    use ('folke/which-key.nvim') 
+    use ('folke/which-key.nvim')
 
     use {"lukas-reineke/indent-blankline.nvim", tag = '*', config = function()
         require("ibl").setup()
@@ -155,33 +156,10 @@ return require('packer').startup(function(use)
     use 'theprimeagen/vim-be-good'
 
 
-    -- use {'chrisgrieser/nvim-origami', tag = '*', config = function() 
-    --     -- default settings
-    --     require("origami").setup {
-    --         useLspFoldsWithTreesitterFallback = true,
-    --         pauseFoldsOnSearch = true,
-    --         foldtext = {
-    --             enabled = true,
-    --             padding = 3,
-    --             lineCount = {
-    --                 template = "%d lines", -- `%d` is replaced with the number of folded lines
-    --                 hlgroup = "Comment",
-    --             },
-    --             diagnosticsCount = true, -- uses hlgroups and icons from `vim.diagnostic.config().signs`
-    --             gitsignsCount = true, -- requires `gitsigns.nvim`
-    --             disableOnFt = { "snacks_picker_input" }, ---@type string[]
-    --         },
-    --         autoFold = {
-    --             enabled = false,
-    --             kinds = { "comment", "imports" }, ---@type lsp.FoldingRangeKind[]
-    --         },
-    --         foldKeymaps = {
-    --             setup = true, -- modifies `h`, `l`, `^`, and `$`
-    --             closeOnlyOnFirstColumn = false, -- `h` and `^` only close in the 1st column
-    --             scrollLeftOnCaret = false, -- `^` should scroll left (basically mapped to `0^`)
-    --         },
-    --     }
-    -- end}
+    use {'chrisgrieser/nvim-origami', config = function()
+        vim.opt.foldlevel = 99
+        vim.opt.foldlevelstart = 99
+    end}
     use {"let-def/texpresso.vim"}
     use {"lervag/vimtex"}
     use({

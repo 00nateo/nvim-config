@@ -121,7 +121,7 @@ _G.packer_plugins = {
     url = "https://github.com/olimorris/codecompanion.nvim"
   },
   ["copilot.lua"] = {
-    config = { "\27LJ\2\nö\1\0\0\5\0\n\0\r6\0\0\0'\2\1\0B\0\2\0029\0\2\0005\2\4\0005\3\3\0=\3\5\0025\3\6\0005\4\a\0=\4\b\3=\3\t\2B\0\2\1K\0\1\0\15suggestion\vkeymap\1\0\6\fdismiss\1\tprev\1\16accept_line\1\16accept_word\1\tnext\1\vaccept\n<Tab>\1\0\3\22trigger_on_accept\1\17auto_trigger\1\vkeymap\0\npanel\1\0\2\npanel\0\15suggestion\0\1\0\1\fenabled\1\nsetup\fcopilot\frequire\0" },
+    config = { "\27LJ\2\nö\1\0\0\5\0\n\0\r6\0\0\0'\2\1\0B\0\2\0029\0\2\0005\2\4\0005\3\3\0=\3\5\0025\3\6\0005\4\a\0=\4\b\3=\3\t\2B\0\2\1K\0\1\0\15suggestion\vkeymap\1\0\6\tprev\1\tnext\1\fdismiss\1\vaccept\n<Tab>\16accept_line\1\16accept_word\1\1\0\3\17auto_trigger\1\vkeymap\0\22trigger_on_accept\1\npanel\1\0\2\15suggestion\0\npanel\0\1\0\1\fenabled\1\nsetup\fcopilot\frequire\0" },
     loaded = false,
     needs_bufread = false,
     only_cond = false,
@@ -137,6 +137,11 @@ _G.packer_plugins = {
     loaded = true,
     path = "/home/nobce/.local/share/nvim/site/pack/packer/start/friendly-snippets",
     url = "https://github.com/rafamadriz/friendly-snippets"
+  },
+  ["gitsigns.nvim"] = {
+    loaded = true,
+    path = "/home/nobce/.local/share/nvim/site/pack/packer/start/gitsigns.nvim",
+    url = "https://github.com/lewis6991/gitsigns.nvim"
   },
   ["gruvbox-material"] = {
     config = { "\27LJ\2\nè\1\0\0\3\0\f\0\0216\0\0\0009\0\1\0'\2\2\0B\0\2\0016\0\0\0009\0\3\0'\1\5\0=\1\4\0006\0\0\0009\0\3\0'\1\a\0=\1\6\0006\0\0\0009\0\b\0+\1\2\0=\1\t\0006\0\0\0009\0\b\0'\1\v\0=\1\n\0K\0\1\0\tdark\15background\18termguicolors\6o\rmaterial gruvbox_material_foreground\tsoft gruvbox_material_background\6g!colorscheme gruvbox-material\bcmd\bvim\0" },
@@ -187,7 +192,7 @@ _G.packer_plugins = {
     url = "https://github.com/nvim-neo-tree/neo-tree.nvim"
   },
   ["neoscroll.nvim"] = {
-    config = { "\27LJ\2\n§\2\0\0\4\0\a\0\v6\0\0\0'\2\1\0B\0\2\0029\0\2\0005\2\3\0004\3\0\0=\3\4\0025\3\5\0=\3\6\2B\0\2\1K\0\1\0\19ignored_events\1\3\0\0\16WinScrolled\16CursorMoved\rmappings\1\0\v\rpre_hook\0\veasing\vlinear\24duration_multiplier\3\1\25cursor_scrolls_alone\2\22respect_scrolloff\1\rstop_eof\2\16hide_cursor\2\rmappings\0\19ignored_events\0\21performance_mode\1\14post_hook\0\nsetup\14neoscroll\frequire\0" },
+    config = { "\27LJ\2\n§\2\0\0\4\0\a\0\v6\0\0\0'\2\1\0B\0\2\0029\0\2\0005\2\3\0004\3\0\0=\3\4\0025\3\5\0=\3\6\2B\0\2\1K\0\1\0\19ignored_events\1\3\0\0\16WinScrolled\16CursorMoved\rmappings\1\0\v\19ignored_events\0\21performance_mode\1\14post_hook\0\rpre_hook\0\veasing\vlinear\24duration_multiplier\3\1\25cursor_scrolls_alone\2\22respect_scrolloff\1\rstop_eof\2\16hide_cursor\2\rmappings\0\nsetup\14neoscroll\frequire\0" },
     loaded = true,
     path = "/home/nobce/.local/share/nvim/site/pack/packer/start/neoscroll.nvim",
     url = "https://github.com/karb94/neoscroll.nvim"
@@ -206,6 +211,12 @@ _G.packer_plugins = {
     loaded = true,
     path = "/home/nobce/.local/share/nvim/site/pack/packer/start/nvim-lspconfig",
     url = "https://github.com/neovim/nvim-lspconfig"
+  },
+  ["nvim-origami"] = {
+    config = { "\27LJ\2\nL\0\0\2\0\4\0\t6\0\0\0009\0\1\0)\1c\0=\1\2\0006\0\0\0009\0\1\0)\1c\0=\1\3\0K\0\1\0\19foldlevelstart\14foldlevel\bopt\bvim\0" },
+    loaded = true,
+    path = "/home/nobce/.local/share/nvim/site/pack/packer/start/nvim-origami",
+    url = "https://github.com/chrisgrieser/nvim-origami"
   },
   ["nvim-treesitter"] = {
     loaded = true,
@@ -285,6 +296,26 @@ _G.packer_plugins = {
 }
 
 time([[Defining packer_plugins]], false)
+-- Config for: neoscroll.nvim
+time([[Config for neoscroll.nvim]], true)
+try_loadstring("\27LJ\2\n§\2\0\0\4\0\a\0\v6\0\0\0'\2\1\0B\0\2\0029\0\2\0005\2\3\0004\3\0\0=\3\4\0025\3\5\0=\3\6\2B\0\2\1K\0\1\0\19ignored_events\1\3\0\0\16WinScrolled\16CursorMoved\rmappings\1\0\v\19ignored_events\0\21performance_mode\1\14post_hook\0\rpre_hook\0\veasing\vlinear\24duration_multiplier\3\1\25cursor_scrolls_alone\2\22respect_scrolloff\1\rstop_eof\2\16hide_cursor\2\rmappings\0\nsetup\14neoscroll\frequire\0", "config", "neoscroll.nvim")
+time([[Config for neoscroll.nvim]], false)
+-- Config for: toggleterm.nvim
+time([[Config for toggleterm.nvim]], true)
+try_loadstring("\27LJ\2\n8\0\0\3\0\3\0\0066\0\0\0'\2\1\0B\0\2\0029\0\2\0B\0\1\1K\0\1\0\nsetup\15toggleterm\frequire\0", "config", "toggleterm.nvim")
+time([[Config for toggleterm.nvim]], false)
+-- Config for: autoclose.nvim
+time([[Config for autoclose.nvim]], true)
+try_loadstring("\27LJ\2\n7\0\0\3\0\3\0\0066\0\0\0'\2\1\0B\0\2\0029\0\2\0B\0\1\1K\0\1\0\nsetup\14autoclose\frequire\0", "config", "autoclose.nvim")
+time([[Config for autoclose.nvim]], false)
+-- Config for: nvim-origami
+time([[Config for nvim-origami]], true)
+try_loadstring("\27LJ\2\nL\0\0\2\0\4\0\t6\0\0\0009\0\1\0)\1c\0=\1\2\0006\0\0\0009\0\1\0)\1c\0=\1\3\0K\0\1\0\19foldlevelstart\14foldlevel\bopt\bvim\0", "config", "nvim-origami")
+time([[Config for nvim-origami]], false)
+-- Config for: indent-blankline.nvim
+time([[Config for indent-blankline.nvim]], true)
+try_loadstring("\27LJ\2\n1\0\0\3\0\3\0\0066\0\0\0'\2\1\0B\0\2\0029\0\2\0B\0\1\1K\0\1\0\nsetup\bibl\frequire\0", "config", "indent-blankline.nvim")
+time([[Config for indent-blankline.nvim]], false)
 -- Config for: oil.nvim
 time([[Config for oil.nvim]], true)
 try_loadstring("\27LJ\2\n1\0\0\3\0\3\0\0066\0\0\0'\2\1\0B\0\2\0029\0\2\0B\0\1\1K\0\1\0\nsetup\boil\frequire\0", "config", "oil.nvim")
@@ -293,22 +324,6 @@ time([[Config for oil.nvim]], false)
 time([[Config for gruvbox-material]], true)
 try_loadstring("\27LJ\2\nè\1\0\0\3\0\f\0\0216\0\0\0009\0\1\0'\2\2\0B\0\2\0016\0\0\0009\0\3\0'\1\5\0=\1\4\0006\0\0\0009\0\3\0'\1\a\0=\1\6\0006\0\0\0009\0\b\0+\1\2\0=\1\t\0006\0\0\0009\0\b\0'\1\v\0=\1\n\0K\0\1\0\tdark\15background\18termguicolors\6o\rmaterial gruvbox_material_foreground\tsoft gruvbox_material_background\6g!colorscheme gruvbox-material\bcmd\bvim\0", "config", "gruvbox-material")
 time([[Config for gruvbox-material]], false)
--- Config for: indent-blankline.nvim
-time([[Config for indent-blankline.nvim]], true)
-try_loadstring("\27LJ\2\n1\0\0\3\0\3\0\0066\0\0\0'\2\1\0B\0\2\0029\0\2\0B\0\1\1K\0\1\0\nsetup\bibl\frequire\0", "config", "indent-blankline.nvim")
-time([[Config for indent-blankline.nvim]], false)
--- Config for: autoclose.nvim
-time([[Config for autoclose.nvim]], true)
-try_loadstring("\27LJ\2\n7\0\0\3\0\3\0\0066\0\0\0'\2\1\0B\0\2\0029\0\2\0B\0\1\1K\0\1\0\nsetup\14autoclose\frequire\0", "config", "autoclose.nvim")
-time([[Config for autoclose.nvim]], false)
--- Config for: neoscroll.nvim
-time([[Config for neoscroll.nvim]], true)
-try_loadstring("\27LJ\2\n§\2\0\0\4\0\a\0\v6\0\0\0'\2\1\0B\0\2\0029\0\2\0005\2\3\0004\3\0\0=\3\4\0025\3\5\0=\3\6\2B\0\2\1K\0\1\0\19ignored_events\1\3\0\0\16WinScrolled\16CursorMoved\rmappings\1\0\v\rpre_hook\0\veasing\vlinear\24duration_multiplier\3\1\25cursor_scrolls_alone\2\22respect_scrolloff\1\rstop_eof\2\16hide_cursor\2\rmappings\0\19ignored_events\0\21performance_mode\1\14post_hook\0\nsetup\14neoscroll\frequire\0", "config", "neoscroll.nvim")
-time([[Config for neoscroll.nvim]], false)
--- Config for: toggleterm.nvim
-time([[Config for toggleterm.nvim]], true)
-try_loadstring("\27LJ\2\n8\0\0\3\0\3\0\0066\0\0\0'\2\1\0B\0\2\0029\0\2\0B\0\1\1K\0\1\0\nsetup\15toggleterm\frequire\0", "config", "toggleterm.nvim")
-time([[Config for toggleterm.nvim]], false)
 -- Load plugins in order defined by `after`
 time([[Sequenced loading]], true)
 vim.cmd [[ packadd nvim-treesitter ]]
