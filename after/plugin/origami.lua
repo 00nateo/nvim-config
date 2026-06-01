@@ -1,13 +1,15 @@
 -- default settings
 require("origami").setup {
-	-- useLspFoldsWithTreesitterFallback = {
-	-- 	enabled = true,
-	-- 	foldmethodIfNeitherIsAvailable = "indent", ---@type string|fun(bufnr: number): string
-	-- },
+	useLspFoldsWithTreesitterFallback = {
+		enabled = true,
+		foldmethodIfNeitherIsAvailable = "indent", ---@type string|fun(bufnr: number): string
+	},
 	pauseFoldsOnSearch = true,
 	foldtext = {
 		enabled = true,
-		padding = 3,
+		padding = {
+            width = 3,
+        },
 		lineCount = {
 			template = "%d lines", -- `%d` is replaced with the number of folded lines
 			hlgroup = "Comment",

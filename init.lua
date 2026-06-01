@@ -1,4 +1,5 @@
-vim.g.lspconfig_deprecation_warnings = false
+vim.g.lspconfig_deprecation_warnings = true 
+
 -- Set leader key
 vim.g.mapleader = " "
 vim.g.maplocalleader = " "
@@ -43,15 +44,22 @@ vim.opt.expandtab = true
 vim.opt.incsearch = true       -- set incsearch
 vim.opt.hlsearch = true       -- set incsearch
 vim.opt.termguicolors  = true
-vim.opt.scrolloff = 8
+vim.opt.scrolloff = 6
 vim.opt.updatetime = 50
 
 vim.opt.number = true            -- set number
 vim.opt.smartindent = true       -- set smartindent
 vim.opt.syntax = "on"            -- syntax highlighting
+vim.opt.wrap = true            -- syntax highlighting
+
+-- Cursor line and numbering highlight
+vim.opt.cursorline = true
+vim.opt.cursorlineopt = "both" 
 
 -- Configure texpresso path
 local texpresso_path = "/Users/loaner/.config/nvim/texpresso/build/texpresso"
 vim.g.texpresso_path = texpresso_path
 
+
 pcall(require, "nobce.packer")
+

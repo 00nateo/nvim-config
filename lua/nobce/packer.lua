@@ -9,7 +9,7 @@ return require('packer').startup(function(use)
     use("nvim-tree/nvim-web-devicons")
 
     use {
-        'nvim-telescope/telescope.nvim', tag = '0.1.8',
+        'nvim-telescope/telescope.nvim',
         requires = { {'nvim-lua/plenary.nvim'} }
     }
 
@@ -21,13 +21,8 @@ return require('packer').startup(function(use)
             vim.g.gruvbox_material_foreground = 'material'
             vim.o.termguicolors = true
             vim.o.background = 'dark'
-            -- Enable transparency for all windows, including Neo-tree
-            --vim.api.nvim_set_hl(0, 'Normal', { bg = 'none' })
-            --vim.api.nvim_set_hl(0, 'NormalNC', { bg = 'none' })
-            --vim.api.nvim_set_hl(0, 'NormalFloat', { bg = 'none' })
-            --vim.api.nvim_set_hl(0, 'FloatBorder', { bg = 'none' })
-            --vim.api.nvim_set_hl(0, 'NeoTreeNormalNC', { bg = 'none' })
-            --vim.api.nvim_set_hl(0, 'EndOfBuffer', { bg = 'none' })
+            vim.api.nvim_set_hl(0, "CursorLine", { bg = "#3c3c3c", force = true })
+            vim.api.nvim_set_hl(0, "CursorLineNr", { fg = "#fabd2f", force = true })
         end
     })
 
@@ -177,6 +172,13 @@ return require('packer').startup(function(use)
         end,
     })
     use{'rachartier/tiny-inline-diagnostic.nvim'}
+    -- Packer (no setup required)
+    -- use {
+    --     "benomahony/oil-git.nvim",
+    --     requires = { "stevearc/oil.nvim" },
+    -- }
+    use{'NeogitOrg/neogit'}
+
 
 
 
